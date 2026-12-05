@@ -636,7 +636,6 @@ a:focus-visible, summary:focus-visible {
 }
 
 .step-num {
-  grid-row: span 2;
   font-family: var(--font);
   font-size: 2rem;
   font-weight: 800;
@@ -646,8 +645,11 @@ a:focus-visible, summary:focus-visible {
   letter-spacing: -0.02em;
 }
 
+.step-body { min-width: 0; }
+
 .steps h3 { margin: 0 0 6px; font-size: 1.25rem; }
 .steps p { margin: 0; color: var(--steel); }
+.steps p + p { margin-top: 12px; }
 
 /* ---------- Lists ---------- */
 .check-list, .plain-list {
