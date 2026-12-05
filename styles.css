@@ -301,12 +301,12 @@ a:focus-visible, summary:focus-visible {
   padding: 96px 0 80px;
 }
 
-.hero-logo {
-  width: 280px;
-  max-width: 75vw;
+.hero-emblem {
+  width: 160px;
+  max-width: 45vw;
   height: auto;
   display: block;
-  margin: 0 auto 28px;
+  margin: 0 auto 24px;
   animation: fadeUp 0.7s ease both;
 }
 
