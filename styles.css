@@ -913,7 +913,7 @@ a:focus-visible, summary:focus-visible {
 
 
 /* Real lockup image in the dark header (DARK variant: pale ice + teal). */
-.brand-lockup { height: 56px; width: auto; display: block; }
-@media (max-width: 960px) { .brand-lockup { height: 52px; } }
+.brand-lockup { height: 64px; width: auto; display: block; }
+@media (max-width: 960px) { .brand-lockup { height: 64px; } }
 /* Hero second line in Arctic Teal, like the brand board. Same words. */
 .hero h1 .accent { color: #16B8A5; }
