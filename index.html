@@ -9,20 +9,30 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="ticker" aria-label="Live cryptocurrency prices">
+  <div class="ticker-inner">
+    <span class="ticker-label"><span class="live-dot"></span>LIVE</span>
+    <span class="ticker-items" id="ticker-items">Loading live market data&hellip;</span>
+    <span class="ticker-updated" id="ticker-updated"></span>
+    <noscript><span class="ticker-unavailable">Market data unavailable &mdash; enable JavaScript for live prices.</span></noscript>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="Trueward Recovery — home">
-      <img src="assets/logo.png" alt="Trueward Recovery" class="brand-logo">
+    <a class="brand" href="index.html" aria-label="Trueward Recovery &mdash; home">
+      <img src="assets/logo-dark.png" alt="Trueward Recovery" class="brand-lockup">
     </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="index.html" class="active">Home</a><a href="services.html">Recovery Services</a><a href="how-it-works.html">How It Works</a><a href="pricing.html">Pricing</a><a href="security.html">Security Center</a><a href="about.html">About</a><a href="faq.html">FAQs</a><a href="contact.html">Contact</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdkUMrw-2Qiu8IJAEA6CtIaxkQt_EXrt84_Rna8IBifNbiJ0A/viewform" class="nav-cta">Start Assessment</a>
+      <a href="services.html">Services</a><a href="how-it-works.html">How It Works</a><a href="pricing.html">Pricing</a><a href="security.html">Security</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdkUMrw-2Qiu8IJAEA6CtIaxkQt_EXrt84_Rna8IBifNbiJ0A/viewform" class="nav-cta">START A FREE ASSESSMENT</a>
     </nav>
   </div>
 </header>
 <main>
 <section class="hero">
   <div class="wrap">
-    <h1>REGAIN ACCESS. MOVE FORWARD.</h1>
+    <h1>REGAIN ACCESS. <span class="accent">MOVE FORWARD.</span></h1>
     <p class="hero-lede">Losing access to a cryptocurrency wallet doesn&rsquo;t always mean losing what&rsquo;s inside. Trueward helps wallet owners assess potential recovery options when passwords are forgotten, seed phrases are incomplete, or access to older wallet files has been lost.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdkUMrw-2Qiu8IJAEA6CtIaxkQt_EXrt84_Rna8IBifNbiJ0A/viewform">START A FREE ASSESSMENT</a>
@@ -31,6 +41,20 @@
     <p class="hero-trust">No upfront fees. No recovery, no service fee. Private assessments. Nationwide service.</p>
   </div>
 </section>
+
+<section class="market" aria-label="Live cryptocurrency market snapshot">
+  <div class="wrap">
+    <div class="market-head">
+      <p class="kicker"><span class="live-dot"></span>LIVE MARKET SNAPSHOT</p>
+      <p class="market-updated" id="market-updated">Connecting to live market data&hellip;</p>
+    </div>
+    <div class="market-grid" id="market-grid">
+      <p class="market-empty">Connecting to live market data&hellip;</p>
+    </div>
+    <noscript><p class="market-empty">Market data unavailable &mdash; enable JavaScript for live prices.</p></noscript>
+  </div>
+</section>
+
 
 <section class="section">
   <div class="wrap narrow center">
@@ -96,5 +120,6 @@
     <p class="footer-copy">&copy; Trueward Recovery. All rights reserved.</p>
   </div>
 </footer>
+  <script src="ticker.js" defer></script>
 </body>
 </html>
