@@ -59,7 +59,7 @@
         '<span class="chg ' + dir + '">' + formatChange(change) + "</span>" +
         "</span>";
     }
-    items.innerHTML = html || '<span class="ticker-unavailable">Market data unavailable</span>';
+    items.innerHTML = html || '<span class="ticker-unavailable">Market data unavailable.</span>';
   }
 
   function renderSnapshot(data) {
@@ -85,7 +85,7 @@
   function renderUnavailable() {
     var items = document.getElementById("ticker-items");
     if (items) {
-      items.innerHTML = '<span class="ticker-unavailable">Market data unavailable</span>';
+      items.innerHTML = '<span class="ticker-unavailable">Market data unavailable.</span>';
     }
     var grid = document.getElementById("market-grid");
     if (grid) {
