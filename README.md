@@ -53,11 +53,12 @@ separate step (GoDaddy DNS) when KD says go.
 
 ## Local sync note (for future pushes)
 
-The first commit was created through GitHub's Contents API, so GitHub
-signed it and its SHA cannot be reproduced locally. The local repo in
-`~/workspace/trueward-website/` therefore carries an UNSIGNED
-reconstruction of the same history: identical trees, messages, authors,
-and dates, but different commit SHAs. Content matches remote exactly;
-SHAs do not. Future pushes must read the parent SHA and base tree from
-the GitHub API (remote), never from local HEAD, and must rebuild the
-local history from remote metadata the same way after each push.
+Local main now matches remote main EXACTLY (same SHAs, not just same
+trees). The original seed commit was created through GitHub's Contents
+API with an America/Chicago (-0600) timezone offset, which is why the
+first local reconstruction had a different SHA; the chain was rebuilt
+from remote metadata on Dec 5, 2026 and the SHAs now agree. Future
+pushes should still read the parent SHA and base tree from the GitHub
+API (remote) as the safety check, and re-sync local main with
+`git commit-tree` (message via `printf '%s'`, no trailing newline)
+and `git update-ref refs/heads/main <sha>` after each push.
