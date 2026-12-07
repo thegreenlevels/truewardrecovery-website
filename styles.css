@@ -926,3 +926,8 @@ a:focus-visible, summary:focus-visible {
 @media (max-width: 960px) { .brand-lockup { height: 64px; } }
 /* Hero second line in Arctic Teal, like the brand board. Same words. */
 .hero h1 .accent { color: #16B8A5; }
+
+/* Partner listing on the Partners page. */
+.partner { margin-top: 2rem; }
+.partner-logo { max-width: 180px; height: auto; display: block; margin-bottom: 1rem; }
+.partner h3 { margin-bottom: 0.5rem; }
